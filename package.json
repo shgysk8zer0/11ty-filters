@@ -55,7 +55,7 @@
     "@shgysk8zer0/importmap": "^1.5.1",
     "@shgysk8zer0/js-utils": "^1.0.2",
     "nunjucks": "^3.2.4",
-    "rollup": "^4.53.3"
+    "rollup": "^5.1.0"
   },
   "peerDependencies": {
     "@shgysk8zer0/importmap": "*",
